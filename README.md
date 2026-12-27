@@ -38,9 +38,7 @@ Corrupted the clean synthetic ECG with three realistic noise sources and evaluat
 * **Gaussian Noise:** Modeled electrode contact noise and electronic thermal/quantization noise, attenuated via a **Low-Pass Filter**.
 * **0.1 Hz Sinusoidal Baseline Wander:** Modeled Respiratory Sinus Arrhythmia (RSA, ~6 breaths/min) and cable motion, removed using a **High-Pass Filter**.
 
-## Repository Structure
-* `report_2.pdf` — Technical report covering ECG physiology, McSharry model parameters, Normal/Tachycardia simulations, and noisy vs. filtered waveform comparisons.
-* `*.m` — MATLAB scripts for McSharry ODE synthesis, R-peak HR validation, and digital filtering.
+
 
 ## Tools
 * **MATLAB**
